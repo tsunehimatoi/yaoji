@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "source": "GeoNames",
+  "sourceDate": "2026-07-27",
+  "license": "CC BY 4.0",
+  "sha256": "d088d650ad395bd80b89b58f7768d3df1f531c25565ea656ae9c92d080ca48e5",
+  "byteLength": 54697984,
+  "asset": "geography.sqlite3.zip",
+  "compressedSha256": "b1d096c0edf84464b967c422ff2ea7fbe3c15f4c16b5ecd1e04dd6d36d40a4fb",
+  "compressedByteLength": 20542226,
+  "maximumCompressedByteLength": 30000000,
+  "counts": {
+    "countries": 249,
+    "admin1": 3831,
+    "admin2": 47357,
+    "admin3": 165902,
+    "admin4_internal": 0,
+    "localities": 2617,
+    "names": 354055,
+    "aliases": 5085,
+    "spatial_points": 51586,
+    "collapsed_localities": 49137,
+    "collapsed_administrative_units": 2139,
+    "suppressed_unresolved_administrative_units": 1802,
+    "coordinate_overrides": 0
+  },
+  "sources": {
+    "countryInfo.txt": "93bafc525813f22e4711ff9ed6d626343094ce48c26388dc7c49189b3d7d5512",
+    "allCountries.zip": "5ce871fbdad814b9f42f4c7862238125f4ac8d8d1b1d42e7e0aa16ec5ca207c6",
+    "cities500.zip": "7095cf13e1fe3ba2efa7bfbcb30a2b0931ec17fbae4e6bd9aed7be63378cca86",
+    "alternateNamesV2.zip": "bdd981f29f8bff558593421defbd081461306370f258d5bacb71c4948e5237de"
+  }
+}

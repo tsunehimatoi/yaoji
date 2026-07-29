@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 1,
+  "source": "GeoNames",
+  "sourceDate": "2026-07-27",
+  "license": "CC BY 4.0",
+  "sha256": "d088d650ad395bd80b89b58f7768d3df1f531c25565ea656ae9c92d080ca48e5",
+  "byteLength": 54697984,
+  "asset": "geography.sqlite3.zip",
+  "compressedSha256": "b1d096c0edf84464b967c422ff2ea7fbe3c15f4c16b5ecd1e04dd6d36d40a4fb",
+  "compressedByteLength": 20542226,
+  "maximumCompressedByteLength": 30000000,
+  "counts": {
+    "countries": 249,
+    "admin1": 3831,
+    "admin2": 47357,
+    "admin3": 165902,
+    "admin4_internal": 0,
+    "localities": 2617,
+    "names": 354055,
+    "aliases": 5085,
+    "spatial_points": 51586,
+    "collapsed_localities": 49137,
+    "collapsed_administrative_units": 2139,
+    "suppressed_unresolved_administrative_units": 1802,
+    "coordinate_overrides": 0
+  },
+  "sources": {
+    "countryInfo.txt": "93bafc525813f22e4711ff9ed6d626343094ce48c26388dc7c49189b3d7d5512",
+    "allCountries.zip": "5ce871fbdad814b9f42f4c7862238125f4ac8d8d1b1d42e7e0aa16ec5ca207c6",
+    "cities500.zip": "7095cf13e1fe3ba2efa7bfbcb30a2b0931ec17fbae4e6bd9aed7be63378cca86",
+    "alternateNamesV2.zip": "bdd981f29f8bff558593421defbd081461306370f258d5bacb71c4948e5237de"
+  },
+  "validation": {
+    "integrityCheck": "ok",
+    "integrity": "ok",
+    "foreignKeyErrors": 0,
+    "cycles": 0,
+    "invalidTypeMappings": 0,
+    "specialRegionRoots": 0,
+    "orphanPublicNodes": 0,
+    "invertedPublicLevels": 0,
+    "invalidCoordinates": 0,
+    "rtreeCountMismatch": 0,
+    "searchIndexMissing": 0,
+    "rtreeRows": 51586,
+    "searchNameRows": 354055
+  },
+  "coordinateAudit": {
+    "boundarySource": "assets/maps/ne_50m_admin_0_countries.geojson",
+    "checked": 219018,
+    "suspicious": 135,
+    "possiblySwapped": 1,
+    "possiblySwappedSample": [
+      {
+        "geonameId": 9212598,
+        "sourceCountry": "AO",
+        "latitude": 16.71518,
+        "longitude": -12.4021,
+        "possiblySwapped": true
+      }
+    ],
+    "sample": [
+      {
+        "geonameId": 448254,
+        "sourceCountry": "MU",
+        "latitude": -10.4,
+        "longitude": 56.61667,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 933908,
+        "sourceCountry": "TF",
+        "latitude": -15.89332,
+        "longitude": 54.52377,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 933910,
+        "sourceCountry": "TF",
+        "latitude": -22.33333,
+        "longitude": 40.36667,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 936202,
+        "sourceCountry": "TF",
+        "latitude": -21.47543,
+        "longitude": 39.67438,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1024029,
+        "sourceCountry": "TF",
+        "latitude": -17.0558,
+        "longitude": 42.72712,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1024037,
+        "sourceCountry": "TF",
+        "latitude": -11.54861,
+        "longitude": 47.33734,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1106583,
+        "sourceCountry": "MU",
+        "latitude": -16.60329,
+        "longitude": 59.65851,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1281881,
+        "sourceCountry": "MV",
+        "latitude": 2.1943,
+        "longitude": 73.11791,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1281892,
+        "sourceCountry": "MV",
+        "latitude": 6.32125,
+        "longitude": 73.19763,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1281893,
+        "sourceCountry": "MV",
+        "latitude": -0.68694,
+        "longitude": 73.16841,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1281918,
+        "sourceCountry": "MV",
+        "latitude": 5.76347,
+        "longitude": 72.98495,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1281937,
+        "sourceCountry": "MV",
+        "latitude": 5.96486,
+        "longitude": 73.38873,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1281945,
+        "sourceCountry": "MV",
+        "latitude": -0.29693,
+        "longitude": 73.42491,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1282096,
+        "sourceCountry": "MV",
+        "latitude": 5.28055,
+        "longitude": 73.58416,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1282101,
+        "sourceCountry": "MV",
+        "latitude": 2.10347,
+        "longitude": 73.57291,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1282256,
+        "sourceCountry": "MV",
+        "latitude": -0.6,
+        "longitude": 73.08333,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1282293,
+        "sourceCountry": "MV",
+        "latitude": 6.61099,
+        "longitude": 72.95337,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1282294,
+        "sourceCountry": "MV",
+        "latitude": 7.0218,
+        "longitude": 72.97981,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1282328,
+        "sourceCountry": "MV",
+        "latitude": 0.22028,
+        "longitude": 73.10162,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1282329,
+        "sourceCountry": "MV",
+        "latitude": 0.38569,
+        "longitude": 73.50921,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1282588,
+        "sourceCountry": "IO",
+        "latitude": -6.0,
+        "longitude": 72.0,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337609,
+        "sourceCountry": "MV",
+        "latitude": 0.75906,
+        "longitude": 73.43296,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337610,
+        "sourceCountry": "MV",
+        "latitude": 0.5306,
+        "longitude": 72.99969,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337611,
+        "sourceCountry": "MV",
+        "latitude": -0.29878,
+        "longitude": 73.42403,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337612,
+        "sourceCountry": "MV",
+        "latitude": 6.88744,
+        "longitude": 73.11402,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337613,
+        "sourceCountry": "MV",
+        "latitude": 6.62207,
+        "longitude": 73.06998,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337616,
+        "sourceCountry": "MV",
+        "latitude": 5.44438,
+        "longitude": 73.36571,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337618,
+        "sourceCountry": "MV",
+        "latitude": 5.76687,
+        "longitude": 73.4136,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337619,
+        "sourceCountry": "MV",
+        "latitude": 5.66812,
+        "longitude": 73.03017,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337620,
+        "sourceCountry": "MV",
+        "latitude": 6.15091,
+        "longitude": 73.29013,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1337622,
+        "sourceCountry": "MV",
+        "latitude": 2.18772,
+        "longitude": 73.09556,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1545752,
+        "sourceCountry": "MU",
+        "latitude": -19.68333,
+        "longitude": 63.41667,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1546748,
+        "sourceCountry": "TF",
+        "latitude": -43.0,
+        "longitude": 67.0,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1547221,
+        "sourceCountry": "TF",
+        "latitude": -37.83333,
+        "longitude": 77.55,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1547449,
+        "sourceCountry": "MU",
+        "latitude": -19.701,
+        "longitude": 63.416,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1905474,
+        "sourceCountry": "VN",
+        "latitude": 16.34468,
+        "longitude": 112.00096,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 1905605,
+        "sourceCountry": "VN",
+        "latitude": 8.82718,
+        "longitude": 114.02253,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 2306774,
+        "sourceCountry": "GQ",
+        "latitude": -1.4068,
+        "longitude": 5.63198,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 2310307,
+        "sourceCountry": "GQ",
+        "latitude": -1.43829,
+        "longitude": 5.63558,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 3370684,
+        "sourceCountry": "SH",
+        "latitude": -37.11284,
+        "longitude": -12.28343,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 3370726,
+        "sourceCountry": "SH",
+        "latitude": -37.06757,
+        "longitude": -12.31155,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 3399637,
+        "sourceCountry": "BR",
+        "latitude": -3.85071,
+        "longitude": -32.41997,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 3670205,
+        "sourceCountry": "CO",
+        "latitude": 12.52449,
+        "longitude": -81.71983,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 3670218,
+        "sourceCountry": "CO",
+        "latitude": 12.57858,
+        "longitude": -81.69973,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 3670229,
+        "sourceCountry": "CO",
+        "latitude": 12.54308,
+        "longitude": -81.71752,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 3671718,
+        "sourceCountry": "CO",
+        "latitude": 13.38479,
+        "longitude": -81.37468,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4030699,
+        "sourceCountry": "PN",
+        "latitude": -25.06667,
+        "longitude": -130.1,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4030723,
+        "sourceCountry": "PN",
+        "latitude": -25.06597,
+        "longitude": -130.10147,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4032619,
+        "sourceCountry": "TO",
+        "latitude": -15.9544,
+        "longitude": -173.79616,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4033741,
+        "sourceCountry": "PF",
+        "latitude": -23.87163,
+        "longitude": -147.68972,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4034366,
+        "sourceCountry": "PF",
+        "latitude": -23.37156,
+        "longitude": -149.46617,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4034689,
+        "sourceCountry": "PF",
+        "latitude": -23.85417,
+        "longitude": -147.63986,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4035518,
+        "sourceCountry": "CK",
+        "latitude": -18.87409,
+        "longitude": -159.78747,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4036514,
+        "sourceCountry": "CK",
+        "latitude": -18.83333,
+        "longitude": -159.775,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4036515,
+        "sourceCountry": "CK",
+        "latitude": -18.84222,
+        "longitude": -159.7875,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4036516,
+        "sourceCountry": "CK",
+        "latitude": -18.85066,
+        "longitude": -159.77772,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4036517,
+        "sourceCountry": "CK",
+        "latitude": -18.85333,
+        "longitude": -159.79306,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4036518,
+        "sourceCountry": "CK",
+        "latitude": -18.86333,
+        "longitude": -159.79222,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 4036519,
+        "sourceCountry": "CK",
+        "latitude": -18.86806,
+        "longitude": -159.78333,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 5880801,
+        "sourceCountry": "AS",
+        "latitude": -14.23377,
+        "longitude": -169.47767,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 5881150,
+        "sourceCountry": "AS",
+        "latitude": -11.05528,
+        "longitude": -171.08833,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 5881165,
+        "sourceCountry": "AS",
+        "latitude": -14.23361,
+        "longitude": -169.51444,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 5881199,
+        "sourceCountry": "AS",
+        "latitude": -11.056,
+        "longitude": -171.082,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 5881436,
+        "sourceCountry": "AS",
+        "latitude": -14.23327,
+        "longitude": -169.47458,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 6542197,
+        "sourceCountry": "IT",
+        "latitude": 35.50177,
+        "longitude": 12.61153,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 6690916,
+        "sourceCountry": "TF",
+        "latitude": -17.04333,
+        "longitude": 42.7448,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 6690917,
+        "sourceCountry": "TF",
+        "latitude": -59.99856,
+        "longitude": 138.9913,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 6724655,
+        "sourceCountry": "TW",
+        "latitude": 26.37004,
+        "longitude": 120.49545,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7267965,
+        "sourceCountry": "AS",
+        "latitude": -14.21946,
+        "longitude": -169.50754,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7268004,
+        "sourceCountry": "AS",
+        "latitude": -14.21946,
+        "longitude": -169.48454,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7268012,
+        "sourceCountry": "AS",
+        "latitude": -14.24525,
+        "longitude": -169.42909,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7268013,
+        "sourceCountry": "AS",
+        "latitude": -14.2277,
+        "longitude": -169.51558,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7268014,
+        "sourceCountry": "AS",
+        "latitude": -14.21713,
+        "longitude": -169.43167,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7303496,
+        "sourceCountry": "MH",
+        "latitude": 12.25111,
+        "longitude": 170.10303,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7303497,
+        "sourceCountry": "MH",
+        "latitude": 11.58363,
+        "longitude": 165.37617,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7303498,
+        "sourceCountry": "MH",
+        "latitude": 4.63333,
+        "longitude": 168.71667,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7303499,
+        "sourceCountry": "MH",
+        "latitude": 11.5,
+        "longitude": 162.25,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7303513,
+        "sourceCountry": "MH",
+        "latitude": 14.61667,
+        "longitude": 168.96667,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7303514,
+        "sourceCountry": "MH",
+        "latitude": 9.0804,
+        "longitude": 165.62782,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7303515,
+        "sourceCountry": "MH",
+        "latitude": 9.81667,
+        "longitude": 160.91667,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7306511,
+        "sourceCountry": "MH",
+        "latitude": 11.34735,
+        "longitude": 162.33733,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7306512,
+        "sourceCountry": "MH",
+        "latitude": 4.58199,
+        "longitude": 168.69636,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7306519,
+        "sourceCountry": "MH",
+        "latitude": 8.93218,
+        "longitude": 165.76416,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7309441,
+        "sourceCountry": "AS",
+        "latitude": -14.54583,
+        "longitude": -168.15,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7521584,
+        "sourceCountry": "KI",
+        "latitude": -2.63493,
+        "longitude": 176.82229,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7521586,
+        "sourceCountry": "KI",
+        "latitude": -1.32957,
+        "longitude": 175.98072,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7521602,
+        "sourceCountry": "KI",
+        "latitude": -1.36567,
+        "longitude": 176.46412,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7521610,
+        "sourceCountry": "KI",
+        "latitude": -2.50113,
+        "longitude": 175.98621,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7626920,
+        "sourceCountry": "FM",
+        "latitude": 1.08249,
+        "longitude": 154.80781,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7626927,
+        "sourceCountry": "FM",
+        "latitude": 3.841,
+        "longitude": 154.93,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7668025,
+        "sourceCountry": "TO",
+        "latitude": -15.9567,
+        "longitude": -173.77833,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7668028,
+        "sourceCountry": "TO",
+        "latitude": -15.60966,
+        "longitude": -175.60811,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7668055,
+        "sourceCountry": "TO",
+        "latitude": -15.9544,
+        "longitude": -173.78963,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7733402,
+        "sourceCountry": "MP",
+        "latitude": 20.54,
+        "longitude": 144.89,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7733412,
+        "sourceCountry": "MP",
+        "latitude": 20.015,
+        "longitude": 145.22,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 7874641,
+        "sourceCountry": "MV",
+        "latitude": 1.83243,
+        "longitude": 73.50257,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 8133700,
+        "sourceCountry": "GR",
+        "latitude": 36.14371,
+        "longitude": 29.57532,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 8181800,
+        "sourceCountry": "AS",
+        "latitude": -14.23327,
+        "longitude": -169.42789,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 8181801,
+        "sourceCountry": "AS",
+        "latitude": -14.24475,
+        "longitude": -169.48162,
+        "possiblySwapped": false
+      },
+      {
+        "geonameId": 8261467,
+        "sourceCountry": "CL",
+        "latitude": -75.00094,
+        "longitude": -71.59309,
+        "possiblySwapped": false
+      }
+    ],
+    "note": "Warnings use conservative country bounding boxes and do not fail the build."
+  },
+  "languageCoverage": {
+    "default": 219956,
+    "de": 5288,
+    "en": 37337,
+    "es": 9564,
+    "fr": 9088,
+    "ja": 16805,
+    "ko": 11093,
+    "ru": 24180,
+    "zh": 20744,
+    "localFallback": 74944,
+    "defaultIsLocal": 44324
+  }
+}

@@ -1,0 +1,35 @@
+{
+    "name": "曜迹｜日月轨迹与天文历",
+    "short_name": "曜迹",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#071421",
+    "theme_color": "#0D2234",
+    "description": "曜迹（YAOJI – Sun & Moon Planner）：观察公农历、节气、日月升落、月相和全球昼夜。",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
